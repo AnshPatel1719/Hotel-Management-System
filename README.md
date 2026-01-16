@@ -141,7 +141,7 @@ Hotel-Management-System/
  👨‍💻 Author
 
 **Ansh Patel**
-M.Sc. IT – VNSGU
+M.Sc. IT 
 
 ---
 
